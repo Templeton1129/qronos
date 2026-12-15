@@ -1,0 +1,1 @@
+const a=["0m","5m","10m","15m","20m","25m","30m","35m","40m","45m","50m","55m"],m=[{name:"不自动更新日志",code:"0"},{name:"5s自动更新日志",code:"5"},{name:"10s自动更新日志",code:"10"}],e="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=facearea&facepad=2&w=256&h=256&q=80";export{e as d,a as h,m as l};
